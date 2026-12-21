@@ -10,7 +10,8 @@
 |---|---|
 | `AGENTS.md` | 로컬 AI 에이전트(Antigravity, Claude Code 등)로 이 폴더를 열었을 때 자동 적용되는 튜터 규칙 |
 | `prompt-grill-me.md` | Gemini 웹/앱(Gem)에서 바로 복사해 쓰는 프롬프트 모음 |
-| `curriculum.md` | 4주 표준 커리큘럼 & 일별 통과 체크리스트 |
+| `curriculum.md` | 6일 초단기 커리큘럼, 하루 시간 배분표 & 통과 체크리스트 |
+| `exam-patterns.md` | 출제 비중, 단골 함정 시그널, 독해·청해 실전 전략 리서치 |
 | `grammar-cheatsheet.md` | 지텔프 문법 6대 핵심 공식 요약 (AI 튜터 기준서 겸용) |
 | `vocab-daily.md` | 6일 지텔프 최빈출 동의어 단어장 (하루 15쌍, 총 90쌍) |
 | `weakness-log.md` | 틀린 유형·약점 누적 오답노트 |
@@ -22,7 +23,7 @@
 ### 방법 A: Gemini 웹/앱 (Gem)으로 공부하기 (가장 쉬움)
 1. Gemini에서 **새 Gem 만들기**를 누릅니다.
 2. **지침(Instructions)**에 `prompt-grill-me.md`의 **2번 프롬프트**를 그대로 붙여넣습니다.
-3. **지식(Knowledge)**에 `curriculum.md`, `grammar-cheatsheet.md`, `vocab-daily.md` 파일을 업로드합니다.
+3. **지식(Knowledge)**에 `curriculum.md`, `exam-patterns.md`, `grammar-cheatsheet.md`, `vocab-daily.md` 파일을 업로드합니다.
 4. 매일 Gem에 들어가서 아래처럼 말하며 시작합니다:
    - `"오늘 Day 1 시작하자"`
    - `"어제 틀린 가정법부터 복습 퀴즈 내줘"`
